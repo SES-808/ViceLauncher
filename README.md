@@ -2,7 +2,26 @@
 
 A lightweight, Steam-style game launcher with a pink **GTA VI** theme, built for launching **Larp** (`series-s.cmd` / `series-x.cmd`) as **Grand Theft Auto VI**, with its own icon, cover art, details and playtime tracking.
 
+
+
+## 🎬 Showcase
+
+<p align="center">
+  <a href="ViceLauncher-showcase.mp4">
+    <img src="preview.gif" alt="Vice Launcher showcase" width="100%">
+  </a>
+  <br>
+  <b><a href="ViceLauncher-showcase.mp4">▶ Click to watch the full video with sound</a></b>
+</p>
+
+## 📸 Screenshots
+
 ![Vice Launcher](screenshot-1.png)
+
+| | |
+|---|---|
+| ![](screenshot-2.png) | ![](screenshot-3.png) |
+
 
 ## ✨ Features
 
@@ -15,16 +34,6 @@ A lightweight, Steam-style game launcher with a pink **GTA VI** theme, built for
 - **Power options**: sleep, restart and shut down from the launcher
 - Uses very little RAM, and slideshow animations pause while a game is running
 - Remembers your settings and presets between restarts
-
-## 📸 Screenshots
-
-| | |
-|---|---|
-| ![](screenshot-2.png) | ![](screenshot-3.png) |
-
-## 🎬 Showcase video
-
-[▶ Watch the showcase (MP4)](ViceLauncher-showcase.mp4)
 
 ## 📥 Download & install
 
