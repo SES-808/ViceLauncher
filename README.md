@@ -6,13 +6,7 @@ A lightweight, Steam-style game launcher with a pink **GTA VI** theme, built for
 
 ## 🎬 Showcase
 
-<p align="center">
-  <a href="ViceLauncher-showcase.mp4">
-    <img src="preview.gif" alt="Vice Launcher showcase" width="100%">
-  </a>
-  <br>
-  <b><a href="ViceLauncher-showcase.mp4">▶ Click to watch the full video with sound</a></b>
-</p>
+### [▶ Watch the showcase on YouTube](https://www.youtube.com/watch?v=Z-jh63E1XV4)
 
 ## 📸 Screenshots
 
